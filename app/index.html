@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="A Black Friday and Cyber Monday deal finder. Every deal was found and price-checked by an agent on 27 November 2026, with its store, sale price, usual price, discount and check time.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="brand">🔦 Bargain Beacon</p>
+    <h1>Real Black Friday deals, checked today.</h1>
+    <p class="lede">Seventeen deals an agent found and price-checked on 27 November 2026 — each with its store, sale price, usual price, discount, check time and an honest verdict on whether it is really a deal. No invented prices: every price below was read on the store's page or in a deals source that names the store.</p>
+    <p class="meta"><span id="deal-count"></span> · <span id="verdict-counts"></span></p>
+  </div>
+</header>
+
+<main>
+  <section id="strip-wrap" class="strip-wrap" aria-label="Best deals">
+    <h2>Biggest savings first</h2>
+    <div id="top-strip" class="strip"></div>
+  </section>
+
+  <section class="controls" aria-label="Search and filters">
+    <label class="ctl search-ctl">Search
+      <input id="q" type="search" placeholder="Try “headphones”, “TV”, “vacuum”…" autocomplete="off">
+    </label>
+    <label class="ctl">Category
+      <select id="cat"></select>
+    </label>
+    <label class="ctl">Store
+      <select id="store"></select>
+    </label>
+    <label class="ctl">Discount
+      <select id="min"></select>
+    </label>
+    <label class="ctl">Sort by
+      <select id="sort"></select>
+    </label>
+    <button id="clear" type="button">Clear filters</button>
+  </section>
+
+  <p id="result-line" class="result-line" aria-live="polite"></p>
+  <div id="grid" class="grid"></div>
+  <div id="detail" class="detail-wrap" hidden></div>
+</main>
+
+<footer>
+  <h2>How these deals were checked</h2>
+  <p>On 27 November 2026 an agent read each price on the store's own product page (Best Buy, Dell, Costco) or in a deals source that names the store and the price (Walmart's Black Friday Top 100, TechSpot's Black Friday list, Hunt4Freebies' live list, DICK'S and Kohl's listings). Each card shows when its price was checked and where it was read. Prices move fast on Black Friday — always confirm the price on the store page before you buy, and check the store's return window.</p>
+  <p>The verdict on each deal comes from its discount alone: 55% or more off is a genuine bargain, 40–54% a strong deal, 25–39% a fair deal, 10–24% a modest saving, under 10% a thin discount. A small discount can still be worth listing when the product almost never drops — the note on the card says so.</p>
+  <p class="fine">Bargain Beacon is an independent deal finder built for the make.fun Black Friday bounty. It is not affiliated with any store named here. Store names and product names belong to their owners; links go to the stores themselves.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
